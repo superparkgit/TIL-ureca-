@@ -11,7 +11,9 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 ### 알고리즘 · Java + Python
 
 - [2026-12-08 · 오늘의 알고리즘 학습 자료 · 두 수의 합](algorithms/2026-12-08-programmers-120802/README.md)
-- [2026-12-09 · 오늘의 알고리즘 자료 · 두 수의 차](algorithms/2026-12-09-programmers-120803/README.md)
+- [2026-12-09 · 오늘의 알고리즘 자료 · 몫 구하기](algorithms/2026-12-09-programmers-120805/README.md)
+- [2026-12-09 · 오늘의 알고리즘 자료 · 숫자 비교하기](algorithms/2026-12-09-programmers-120807/README.md)
+- [2026-12-09 · 오늘의 알고리즘 자료 · 나머지 구하기](algorithms/2026-12-09-programmers-120810/README.md)
 
 ### Java
 
