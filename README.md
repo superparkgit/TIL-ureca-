@@ -11,6 +11,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 ### 알고리즘 · Java + Python
 
 - [2026-12-08 · 오늘의 알고리즘 학습 자료 · 두 수의 합](algorithms/2026-12-08-programmers-120802/README.md)
+- [2026-12-09 · 오늘의 알고리즘 자료 · 두 수의 차](algorithms/2026-12-09-programmers-120803/README.md)
 
 ### Java
 
@@ -70,14 +71,17 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-06 · 오늘의 학습 자료 · getOrDefault로 빈도 누적](java/2026-12-06-map-counting.md)
 - [2026-12-07 · 오늘의 학습 자료 · 배열과 Map으로 양방향 조회](java/2026-12-07-bidirectional-lookup.md)
 - [2026-12-08 · 오늘의 학습 자료 · 정수 나눗셈과 나머지](java/2026-12-08-remainder-and-division.md)
+- [2026-12-09 · 오늘의 Java 학습 자료 · 선언과 재대입 구분](java/2026-12-09-declaration-and-assignment.md)
 
 ### CS
 
 - [2026-12-08 · 오늘의 CS 학습 자료 · 함수 호출과 반환](cs/2026-12-08-function-call-return.md)
+- [2026-12-09 · 오늘의 CS 학습 자료 · 매개변수와 지역 변수의 범위](cs/2026-12-09-parameter-and-local-variable.md)
 
 ### Spring
 
 - [2026-12-08 · 오늘의 Spring 학습 자료 · 생성자 주입의 이유](spring/2026-12-08-constructor-injection.md)
+- [2026-12-09 · 오늘의 Spring 학습 자료 · 빈 등록과 의존성 주입 구분](spring/2026-12-09-component-and-injection.md)
 
 ### SQL
 
@@ -141,6 +145,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-06 · 오늘의 연습 과제 · 구간별 식 점검](math/2026-12-06-piecewise-checkpoint.md)
 - [2026-12-07 · 오늘의 연습 과제 · 절댓값 풀이 설명 점검](math/2026-12-07-absolute-diagnostic.md)
 - [2026-12-08 · 오늘의 연습 과제 · 절댓값 식의 동치와 반례](math/2026-12-08-absolute-counterexample.md)
+- [2026-12-09 · 오늘의 편입수학 과제 · 제곱 후 후보 해 검산](math/2026-12-09-absolute-squaring-check.md)
 
 ## 기록 원칙
 
