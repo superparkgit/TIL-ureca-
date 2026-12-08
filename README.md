@@ -8,6 +8,10 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 
 ## 학습 기록
 
+### 알고리즘 · Java + Python
+
+- [2026-12-08 · 오늘의 알고리즘 학습 자료 · 두 수의 합](algorithms/2026-12-08-programmers-120802/README.md)
+
 ### Java
 
 - [2026-09-25 · String과 StringBuilder](java/2026-09-25-string-vs-stringbuilder.md)
@@ -66,6 +70,14 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-06 · 오늘의 학습 자료 · getOrDefault로 빈도 누적](java/2026-12-06-map-counting.md)
 - [2026-12-07 · 오늘의 학습 자료 · 배열과 Map으로 양방향 조회](java/2026-12-07-bidirectional-lookup.md)
 - [2026-12-08 · 오늘의 학습 자료 · 정수 나눗셈과 나머지](java/2026-12-08-remainder-and-division.md)
+
+### CS
+
+- [2026-12-08 · 오늘의 CS 학습 자료 · 함수 호출과 반환](cs/2026-12-08-function-call-return.md)
+
+### Spring
+
+- [2026-12-08 · 오늘의 Spring 학습 자료 · 생성자 주입의 이유](spring/2026-12-08-constructor-injection.md)
 
 ### SQL
 
