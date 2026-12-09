@@ -15,6 +15,8 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-09 · 오늘의 알고리즘 자료 · 숫자 비교하기](algorithms/2026-12-09-programmers-120807/README.md)
 - [2026-12-09 · 오늘의 알고리즘 자료 · 나머지 구하기](algorithms/2026-12-09-programmers-120810/README.md)
 - [2026-12-10 · 오늘의 알고리즘 자료 · 나이 출력](algorithms/2026-12-10-programmers-120820/README.md)
+- [2026-12-10 · 오늘의 알고리즘 자료 · 각도기](algorithms/2026-12-10-programmers-120829/README.md)
+- [2026-12-10 · 오늘의 알고리즘 자료 · 양꼬치](algorithms/2026-12-10-programmers-120830/README.md)
 
 ### Java
 
