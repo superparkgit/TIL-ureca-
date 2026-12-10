@@ -1,8 +1,22 @@
 # TIL-ureca-
 
-Java·Spring·CS와 공대 편입수학을 공부하며 직접 이해한 내용을 기록하는 저장소입니다.
+Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 공부한 내용을 기록합니다.
+
+날짜별 파일을 추가한 뒤 `python3 scripts/update_index.py`로 아래 목록을 갱신합니다.
+
+자료가 작성된 날짜와 본인의 학습 완료 여부는 구분하며, 실제 수행 결과는 공부한 뒤 기록합니다.
 
 ## 학습 기록
+
+### 알고리즘 · Java + Python
+
+- [2026-12-08 · 오늘의 알고리즘 학습 자료 · 두 수의 합](algorithms/2026-12-08-programmers-120802/README.md)
+- [2026-12-09 · 오늘의 알고리즘 자료 · 몫 구하기](algorithms/2026-12-09-programmers-120805/README.md)
+- [2026-12-09 · 오늘의 알고리즘 자료 · 숫자 비교하기](algorithms/2026-12-09-programmers-120807/README.md)
+- [2026-12-09 · 오늘의 알고리즘 자료 · 나머지 구하기](algorithms/2026-12-09-programmers-120810/README.md)
+- [2026-12-10 · 오늘의 알고리즘 자료 · 나이 출력](algorithms/2026-12-10-programmers-120820/README.md)
+- [2026-12-10 · 오늘의 알고리즘 자료 · 각도기](algorithms/2026-12-10-programmers-120829/README.md)
+- [2026-12-10 · 오늘의 알고리즘 자료 · 양꼬치](algorithms/2026-12-10-programmers-120830/README.md)
 
 ### Java
 
@@ -20,22 +34,66 @@ Java·Spring·CS와 공대 편입수학을 공부하며 직접 이해한 내용�
 - [2026-10-08 · 미등장 상태와 첫 위치 기록](java/2026-10-08-sentinel-first-position.md)
 - [2026-10-10 · 문자열 비교와 조기 종료](java/2026-10-10-early-exit.md)
 - [2026-10-11 · 상태가 바뀌는 순간 세기](java/2026-10-11-state-transition.md)
-- [2026-10-12 · 빈도 배열](java/2026-10-12-frequency-array.md)
+- [2026-10-12 · 등장 여부에서 등장 횟수로: 빈도 배열](java/2026-10-12-frequency-array.md)
 - [2026-10-13 · 조건을 만족할 때만 누적하기](java/2026-10-13-conditional-count.md)
-- [2026-10-14 · 연속 상태와 누적 결과](java/2026-10-14-streak-state.md)
-- [2026-10-15 · 배열과 문자열 길이 문법](java/2026-10-15-length-syntax.md)
-- [2026-10-17 · char 덧셈과 문자열 연결](java/2026-10-17-char-addition.md)
-- [2026-10-18 · 문자 코드와 숫자 값](java/2026-10-18-char-code-value.md)
+- [2026-10-14 · 연속 상태와 누적 결과 분리하기](java/2026-10-14-streak-state.md)
+- [2026-10-15 · 배열 length와 문자열 length()](java/2026-10-15-length-syntax.md)
+- [2026-10-17 · char 덧셈과 문자열 연결 구별하기](java/2026-10-17-char-addition.md)
+- [2026-10-18 · 문자 코드와 숫자 값 구별하기](java/2026-10-18-char-code-value.md)
 - [2026-10-19 · Arrays.sort와 원본 변경](java/2026-10-19-arrays-sort.md)
-- [2026-10-20 · 평균과 중앙값](java/2026-10-20-mean-median.md)
-- [2026-10-21 · 순위와 배열 인덱스](java/2026-10-21-rank-index.md)
-- [2026-10-22 · 문자 정렬과 역순 출력](java/2026-10-22-char-sort-reverse.md)
-- [2026-10-23 · 이진 탐색](java/2026-10-23-binary-search.md)
-- [2026-10-24 · 표준 이진 탐색 반환값](java/2026-10-24-binary-search-return.md)
-- [2026-10-25 · HashMap 빈도 집계](java/2026-10-25-map-frequency.md)
-- [2026-10-26 · Set과 Map 선택](java/2026-10-26-set-vs-map.md)
-- [2026-10-27 · Set 조회와 List 정렬](java/2026-10-27-set-list-sort.md)
-- [2026-10-31 · 집합 개수 공식](java/2026-10-31-set-count-formula.md)
+- [2026-10-20 · 평균과 중앙값의 계산 순서](java/2026-10-20-mean-median.md)
+- [2026-10-21 · 순위를 배열 인덱스로 바꾸기](java/2026-10-21-rank-index.md)
+- [2026-10-22 · 문자 배열 정렬과 역순 출력](java/2026-10-22-char-sort-reverse.md)
+- [2026-10-23 · 정렬된 배열에서 이진 탐색하기](java/2026-10-23-binary-search.md)
+- [2026-10-24 · Arrays.binarySearch 반환값 읽기](java/2026-10-24-binary-search-return.md)
+- [2026-10-25 · HashMap으로 빈도 집계하기](java/2026-10-25-map-frequency.md)
+- [2026-10-26 · 존재 여부는 Set, 연결된 값은 Map](java/2026-10-26-set-vs-map.md)
+- [2026-10-27 · 조회용 Set과 출력용 List 조합하기](java/2026-10-27-set-list-sort.md)
+- [2026-10-31 · 집합 원소를 저장하지 않고 개수 구하기](java/2026-10-31-set-count-formula.md)
+- [2026-11-05 · ArrayDeque로 스택 다루기](java/2026-11-05-deque-stack.md)
+- [2026-11-06 · 스택 대신 개수로 괄호 판정하기](java/2026-11-06-prefix-balance.md)
+- [2026-11-08 · 스택 취소와 누적 합](java/2026-11-08-stack-undo.md)
+- [2026-11-09 · 큐와 스택의 제거 순서](java/2026-11-09-fifo.md)
+- [2026-11-10 · 오늘의 학습 자료: 큐 회전과 반복문 불변식](java/2026-11-10-queue-rotation.md)
+- [2026-11-13 · 오늘의 학습 자료 · 큐 한 바퀴와 나머지](java/2026-11-13-queue-full-turn.md)
+- [2026-11-16 · 오늘의 학습 자료 · 덱의 조회와 제거](java/2026-11-16-deque-empty.md)
+- [2026-11-18 · 오늘의 학습 자료 · 큐 반복 조건](java/2026-11-18-queue-loop-guard.md)
+- [2026-11-19 · 오늘의 학습 자료 · String 값 비교](java/2026-11-19-string-equality.md)
+- [2026-11-20 · 오늘의 학습 자료 · 배열 복사와 참조](java/2026-11-20-array-copy.md)
+- [2026-11-21 · 오늘의 학습 자료 · 2차원 배열의 행과 열](java/2026-11-21-two-dimensional-array.md)
+- [2026-11-22 · 오늘의 학습 자료 · 최댓값 초기화와 위치](java/2026-11-22-maximum-initialization.md)
+- [2026-11-23 · 오늘의 학습 자료 · 문자열 길이와 접근 범위](java/2026-11-23-string-index.md)
+- [2026-11-24 · 오늘의 학습 자료 · boolean 표시와 중복 제거](java/2026-11-24-boolean-marking.md)
+- [2026-11-25 · 오늘의 학습 자료 · 영문 문자와 배열 인덱스](java/2026-11-25-character-index.md)
+- [2026-11-26 · 오늘의 학습 자료 · 반복문 상태의 범위](java/2026-11-26-state-scope.md)
+- [2026-11-29 · 오늘의 학습 자료 · 위치를 지정한 접두사 검사](java/2026-11-29-prefix-offset.md)
+- [2026-11-30 · 오늘의 학습 자료 · 정렬 기준 연결](java/2026-11-30-comparator-chain.md)
+- [2026-12-01 · 오늘의 학습 자료 · 안정 정렬](java/2026-12-01-stable-sort.md)
+- [2026-12-02 · 오늘의 학습 자료 · 정수 비교와 오버플로](java/2026-12-02-integer-comparison.md)
+- [2026-12-03 · 오늘의 학습 자료 · 정렬 위치와 원래 위치](java/2026-12-03-index-mapping.md)
+- [2026-12-04 · 오늘의 학습 자료 · 집합과 순서](java/2026-12-04-set-order.md)
+- [2026-12-05 · 오늘의 학습 자료 · 집합으로 현재 상태 표현하기](java/2026-12-05-set-state.md)
+- [2026-12-06 · 오늘의 학습 자료 · getOrDefault로 빈도 누적](java/2026-12-06-map-counting.md)
+- [2026-12-07 · 오늘의 학습 자료 · 배열과 Map으로 양방향 조회](java/2026-12-07-bidirectional-lookup.md)
+- [2026-12-08 · 오늘의 학습 자료 · 정수 나눗셈과 나머지](java/2026-12-08-remainder-and-division.md)
+- [2026-12-09 · 오늘의 Java 학습 자료 · 선언과 재대입 구분](java/2026-12-09-declaration-and-assignment.md)
+- [2026-12-10 · 오늘의 Java 학습 자료 · 반환 경로와 도달할 수 없는 코드](java/2026-12-10-return-path.md)
+
+### CS
+
+- [2026-12-08 · 오늘의 CS 학습 자료 · 함수 호출과 반환](cs/2026-12-08-function-call-return.md)
+- [2026-12-09 · 오늘의 CS 학습 자료 · 매개변수와 지역 변수의 범위](cs/2026-12-09-parameter-and-local-variable.md)
+- [2026-12-10 · 오늘의 CS 학습 자료 · 조건 분기의 실행 경로](cs/2026-12-10-branch-path-trace.md)
+
+### Spring
+
+- [2026-12-08 · 오늘의 Spring 학습 자료 · 생성자 주입의 이유](spring/2026-12-08-constructor-injection.md)
+- [2026-12-09 · 오늘의 Spring 학습 자료 · 빈 등록과 의존성 주입 구분](spring/2026-12-09-component-and-injection.md)
+- [2026-12-10 · 오늘의 Spring 학습 자료 · Controller와 Service의 반환 역할](spring/2026-12-10-controller-service-return.md)
+
+### SQL
+
+- [2026-12-08 · 선택 학습 자료 · WHERE와 나머지 조건](sql/2026-12-08-remainder-filter.md)
 
 ### 편입수학
 
@@ -44,7 +102,7 @@ Java·Spring·CS와 공대 편입수학을 공부하며 직접 이해한 내용�
 - [2026-09-28 · 근의 공식과 검산](math/2026-09-28-quadratic-formula.md)
 - [2026-09-29 · 이차방정식의 근과 계수](math/2026-09-29-roots-and-coefficients.md)
 - [2026-09-30 · 이차방정식 종합 복습](math/2026-09-30-quadratic-review.md)
-- [2026-10-01 · 이차방정식 오답 점검](math/2026-10-01-quadratic-error-check.md)
+- [2026-10-01 · 이차방정식 오답 점검: 부호·판별식·검산](math/2026-10-01-quadratic-error-check.md)
 - [2026-10-02 · 이차방정식 풀이법 선택하기](math/2026-10-02-quadratic-method-choice.md)
 - [2026-10-04 · 이차방정식 핵심 진단](math/2026-10-04-quadratic-checkpoint.md)
 - [2026-10-05 · 이차방정식 오답을 고치는 4단계](math/2026-10-05-quadratic-correction.md)
@@ -53,27 +111,54 @@ Java·Spring·CS와 공대 편입수학을 공부하며 직접 이해한 내용�
 - [2026-10-08 · 후보 해의 오류 찾기](math/2026-10-08-candidate-roots.md)
 - [2026-10-10 · 방정식의 해와 그래프 교점](math/2026-10-10-roots-intersections.md)
 - [2026-10-11 · 이차함수 대칭축으로 검산하기](math/2026-10-11-symmetry-review.md)
-- [2026-10-12 · 이차함수 최솟값 확인하기](math/2026-10-12-quadratic-minimum.md)
-- [2026-10-13 · 계수가 있는 완전제곱식](math/2026-10-13-completing-square-coefficient.md)
-- [2026-10-14 · 완전제곱식 전개 검산](math/2026-10-14-expansion-check.md)
-- [2026-10-15 · 꼭짓점 형태의 부호 읽기](math/2026-10-15-vertex-reading.md)
-- [2026-10-17 · 이차함수의 두 표현](math/2026-10-17-equivalent-forms.md)
-- [2026-10-18 · 이차함수 개념 점검](math/2026-10-18-quadratic-concept-check.md)
-- [2026-10-19 · 꼭짓점과 근 구별하기](math/2026-10-19-vertex-vs-roots.md)
-- [2026-10-20 · 이차함수 반례 찾기](math/2026-10-20-quadratic-counterexample.md)
-- [2026-10-21 · 최솟값과 실근 개수](math/2026-10-21-minimum-and-roots.md)
-- [2026-10-22 · 중근과 그래프](math/2026-10-22-double-root.md)
-- [2026-10-23 · 이차방정식 짧은 진단](math/2026-10-23-quadratic-small-check.md)
-- [2026-10-24 · 판별식 부호 점검](math/2026-10-24-discriminant-sign.md)
-- [2026-10-25 · 매개변수와 실근 조건](math/2026-10-25-parameter-discriminant.md)
-- [2026-10-26 · 실근 조건 문장 해석](math/2026-10-26-root-condition-language.md)
-- [2026-10-27 · 판별식과 범위 분류](math/2026-10-27-root-partition.md)
-- [2026-10-31 · 판별식 경계 검산](math/2026-10-31-boundary-check.md)
+- [2026-10-12 · 완전제곱식으로 이차함수 최솟값 확인하기](math/2026-10-12-quadratic-minimum.md)
+- [2026-10-13 · 최고차항 계수가 있는 완전제곱식](math/2026-10-13-completing-square-coefficient.md)
+- [2026-10-14 · 완전제곱식 변형을 전개로 검산하기](math/2026-10-14-expansion-check.md)
+- [2026-10-15 · 꼭짓점 형태에서 부호 읽기](math/2026-10-15-vertex-reading.md)
+- [2026-10-17 · 이차함수의 같은 식을 두 형태로 읽기](math/2026-10-17-equivalent-forms.md)
+- [2026-10-18 · 이차함수 개념을 문장으로 점검하기](math/2026-10-18-quadratic-concept-check.md)
+- [2026-10-19 · 꼭짓점과 근을 구별하기](math/2026-10-19-vertex-vs-roots.md)
+- [2026-10-20 · 이차함수 설명의 반례 찾기](math/2026-10-20-quadratic-counterexample.md)
+- [2026-10-21 · 최솟값으로 실근 개수 설명하기](math/2026-10-21-minimum-and-roots.md)
+- [2026-10-22 · 중근을 식과 그래프로 연결하기](math/2026-10-22-double-root.md)
+- [2026-10-23 · 이차방정식 짧은 진단과 자기 검산](math/2026-10-23-quadratic-small-check.md)
+- [2026-10-24 · 판별식 부호 계산 점검](math/2026-10-24-discriminant-sign.md)
+- [2026-10-25 · 매개변수가 있는 실근 조건](math/2026-10-25-parameter-discriminant.md)
+- [2026-10-26 · 실근 조건을 부등식으로 옮기기](math/2026-10-26-root-condition-language.md)
+- [2026-10-27 · 판별식으로 매개변수 범위 나누기](math/2026-10-27-root-partition.md)
+- [2026-10-31 · 판별식 경계값의 양옆 확인하기](math/2026-10-31-boundary-check.md)
+- [2026-11-05 · 판별식 경계 복습](math/2026-11-05-discriminant-recall.md)
+- [2026-11-06 · 포물선과 수평선의 교점 개수](math/2026-11-06-quadratic-level.md)
+- [2026-11-08 · 근의 합과 곱으로 검산](math/2026-11-08-root-verification.md)
+- [2026-11-09 · 수평선 높이와 교점 검산](math/2026-11-09-horizontal-level.md)
+- [2026-11-10 · 오늘의 학습 자료: 포물선에서 부등식으로 읽기](math/2026-11-10-quadratic-inequality.md)
+- [2026-11-13 · 오늘의 연습 과제 · 인수분해와 이차부등식의 부호](math/2026-11-13-quadratic-sign.md)
+- [2026-11-16 · 오늘의 연습 과제 · 이차부등식의 중근](math/2026-11-16-double-root.md)
+- [2026-11-18 · 오늘의 연습 과제 · 이차부등식의 공통 범위](math/2026-11-18-quadratic-intersection.md)
+- [2026-11-19 · 오늘의 연습 과제 · 부등식의 합집합](math/2026-11-19-interval-union.md)
+- [2026-11-20 · 오늘의 연습 과제 · 절댓값과 거리](math/2026-11-20-absolute-value.md)
+- [2026-11-21 · 오늘의 연습 과제 · 절댓값 부등식의 음수 경계](math/2026-11-21-absolute-negative.md)
+- [2026-11-22 · 오늘의 연습 과제 · 절댓값 방정식의 두 해](math/2026-11-22-absolute-equation.md)
+- [2026-11-23 · 오늘의 연습 과제 · 절댓값 안의 계수](math/2026-11-23-absolute-scaling.md)
+- [2026-11-24 · 오늘의 연습 과제 · 거리의 하한과 상한](math/2026-11-24-absolute-band.md)
+- [2026-11-25 · 오늘의 연습 과제 · 절댓값 기초 점검](math/2026-11-25-absolute-checkpoint.md)
+- [2026-11-26 · 오늘의 연습 과제 · 해와 추가 조건](math/2026-11-26-domain-restriction.md)
+- [2026-11-29 · 오늘의 연습 과제 · 절댓값을 구간별로 풀기](math/2026-11-29-absolute-cases.md)
+- [2026-11-30 · 오늘의 연습 과제 · 절댓값 구간 검산](math/2026-11-30-absolute-review.md)
+- [2026-12-01 · 오늘의 연습 과제 · 두 절댓값의 경계](math/2026-12-01-two-absolute-values.md)
+- [2026-12-02 · 오늘의 연습 과제 · 거리 합의 최솟값](math/2026-12-02-distance-sum-review.md)
+- [2026-12-03 · 오늘의 연습 과제 · 거리 차의 구간별 식](math/2026-12-03-distance-difference.md)
+- [2026-12-04 · 오늘의 연습 과제 · 거리 합 부등식](math/2026-12-04-distance-inequality.md)
+- [2026-12-05 · 오늘의 연습 과제 · 거리 차의 범위](math/2026-12-05-distance-difference-bound.md)
+- [2026-12-06 · 오늘의 연습 과제 · 구간별 식 점검](math/2026-12-06-piecewise-checkpoint.md)
+- [2026-12-07 · 오늘의 연습 과제 · 절댓값 풀이 설명 점검](math/2026-12-07-absolute-diagnostic.md)
+- [2026-12-08 · 오늘의 연습 과제 · 절댓값 식의 동치와 반례](math/2026-12-08-absolute-counterexample.md)
+- [2026-12-09 · 오늘의 편입수학 과제 · 제곱 후 후보 해 검산](math/2026-12-09-absolute-squaring-check.md)
+- [2026-12-10 · 오늘의 편입수학 과제 · 절댓값 부등식의 그리고·또는](math/2026-12-10-absolute-and-or.md)
 
 ## 기록 원칙
 
-- 개념을 자신의 말로 다시 설명합니다.
-- 실행 가능한 예제와 핵심 질문을 함께 남깁니다.
-- 수학은 풀이 과정을 생략하지 않고 오답 원인을 기록합니다.
-- 강의·교재 원문을 복제하지 않고 직접 작성한 요약만 공개합니다.
-- 비밀번호, 토큰, 개인정보와 공개 전 특허 아이디어는 기록하지 않습니다.
+- 개념과 직접 만든 예제, 핵심 질문을 함께 남깁니다.
+- 실제 학습·제출·테스트 완료 여부는 확인한 범위만 기록합니다.
+- 수학은 손풀이와 검산, 오답 원인을 기록합니다.
+- 강의·교재 원문, 비밀값과 공개 전 특허 아이디어는 올리지 않습니다.
