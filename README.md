@@ -79,6 +79,10 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-09 · 오늘의 Java 학습 자료 · 선언과 재대입 구분](java/2026-12-09-declaration-and-assignment.md)
 - [2026-12-10 · 오늘의 Java 학습 자료 · 반환 경로와 도달할 수 없는 코드](java/2026-12-10-return-path.md)
 
+### Python
+
+- [2026-12-10 · Java·Python 문법 복습 · 조건문과 정수 나눗셈](python/2026-12-10-java-python-syntax-review.md)
+
 ### CS
 
 - [2026-12-08 · 오늘의 CS 학습 자료 · 함수 호출과 반환](cs/2026-12-08-function-call-return.md)
