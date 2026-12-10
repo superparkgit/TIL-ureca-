@@ -17,6 +17,9 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-10 · 오늘의 알고리즘 자료 · 나이 출력](algorithms/2026-12-10-programmers-120820/README.md)
 - [2026-12-10 · 오늘의 알고리즘 자료 · 각도기](algorithms/2026-12-10-programmers-120829/README.md)
 - [2026-12-10 · 오늘의 알고리즘 자료 · 양꼬치](algorithms/2026-12-10-programmers-120830/README.md)
+- [2026-12-11 · 피자 나눠 먹기 (1) · Java·Python AI 참고 자료](algorithms/2026-12-11-programmers-120814/README.md)
+- [2026-12-11 · 배열의 평균값 · Java·Python AI 참고 자료](algorithms/2026-12-11-programmers-120817/README.md)
+- [2026-12-11 · 짝수의 합 · Java·Python AI 참고 자료](algorithms/2026-12-11-programmers-120831/README.md)
 
 ### Java
 
@@ -78,6 +81,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-08 · 오늘의 학습 자료 · 정수 나눗셈과 나머지](java/2026-12-08-remainder-and-division.md)
 - [2026-12-09 · 오늘의 Java 학습 자료 · 선언과 재대입 구분](java/2026-12-09-declaration-and-assignment.md)
 - [2026-12-10 · 오늘의 Java 학습 자료 · 반환 경로와 도달할 수 없는 코드](java/2026-12-10-return-path.md)
+- [2026-12-11 · 오늘의 Java 자료 · 정수 나눗셈과 double 변환 위치](java/2026-12-11-int-double-division.md)
 
 ### Python
 
@@ -88,12 +92,14 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-08 · 오늘의 CS 학습 자료 · 함수 호출과 반환](cs/2026-12-08-function-call-return.md)
 - [2026-12-09 · 오늘의 CS 학습 자료 · 매개변수와 지역 변수의 범위](cs/2026-12-09-parameter-and-local-variable.md)
 - [2026-12-10 · 오늘의 CS 학습 자료 · 조건 분기의 실행 경로](cs/2026-12-10-branch-path-trace.md)
+- [2026-12-11 · 오늘의 CS 자료 · 반복문의 실행 상태 추적](cs/2026-12-11-loop-trace.md)
 
 ### Spring
 
 - [2026-12-08 · 오늘의 Spring 학습 자료 · 생성자 주입의 이유](spring/2026-12-08-constructor-injection.md)
 - [2026-12-09 · 오늘의 Spring 학습 자료 · 빈 등록과 의존성 주입 구분](spring/2026-12-09-component-and-injection.md)
 - [2026-12-10 · 오늘의 Spring 학습 자료 · Controller와 Service의 반환 역할](spring/2026-12-10-controller-service-return.md)
+- [2026-12-11 · 오늘의 Spring 자료 · 코딩 문제 입력 보장과 HTTP 입력 검증](spring/2026-12-11-request-parameter-validation.md)
 
 ### SQL
 
@@ -159,6 +165,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-08 · 오늘의 연습 과제 · 절댓값 식의 동치와 반례](math/2026-12-08-absolute-counterexample.md)
 - [2026-12-09 · 오늘의 편입수학 과제 · 제곱 후 후보 해 검산](math/2026-12-09-absolute-squaring-check.md)
 - [2026-12-10 · 오늘의 편입수학 과제 · 절댓값 부등식의 그리고·또는](math/2026-12-10-absolute-and-or.md)
+- [2026-12-11 · 오늘의 편입수학 과제 · 구간의 교집합과 경계](math/2026-12-11-interval-intersection.md)
 
 ## 기록 원칙
 
