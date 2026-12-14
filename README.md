@@ -26,6 +26,9 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-13 · 짝수는 싫어요 · Java·Python AI 참고 자료](algorithms/2026-12-13-programmers-120813/README.md)
 - [2026-12-13 · 가장 큰 수 찾기 · Java·Python AI 참고 자료](algorithms/2026-12-13-programmers-120899/README.md)
 - [2026-12-13 · 문자열안에 문자열 · Java·Python AI 참고 자료](algorithms/2026-12-13-programmers-120908/README.md)
+- [2026-12-14 · 중복된 숫자 개수 · Java·Python AI 참고 자료](algorithms/2026-12-14-programmers-120583/README.md)
+- [2026-12-14 · 배열 뒤집기 · Java·Python AI 참고 자료](algorithms/2026-12-14-programmers-120821/README.md)
+- [2026-12-14 · 뒤집힌 문자열 · Java·Python AI 참고 자료](algorithms/2026-12-14-programmers-120822/README.md)
 
 ### Java
 
@@ -90,6 +93,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-11 · 오늘의 Java 자료 · 정수 나눗셈과 double 변환 위치](java/2026-12-11-int-double-division.md)
 - [2026-12-12 · 오늘의 Java·Python 자료 · 빈 배열과 리스트, 길이와 반복](java/2026-12-12-array-list-syntax.md)
 - [2026-12-13 · 오늘의 Java·Python 자료 · break와 return의 종료 범위](java/2026-12-13-break-return-scope.md)
+- [2026-12-14 · 오늘의 Java·Python 문법 자료 · 배열 대입과 복사](java/2026-12-14-array-copy-and-assignment.md)
 
 ### Python
 
@@ -103,6 +107,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-11 · 오늘의 CS 자료 · 반복문의 실행 상태 추적](cs/2026-12-11-loop-trace.md)
 - [2026-12-12 · 오늘의 CS 자료 · 합계·개수·변환 구분하기](cs/2026-12-12-count-sum-transform.md)
 - [2026-12-13 · 오늘의 CS 자료 · 값과 인덱스의 상태](cs/2026-12-13-value-index-state.md)
+- [2026-12-14 · 오늘의 CS 자료 · 같은 목록과 새 목록 구분](cs/2026-12-14-copy-alias.md)
 
 ### Spring
 
@@ -112,6 +117,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-11 · 오늘의 Spring 자료 · 코딩 문제 입력 보장과 HTTP 입력 검증](spring/2026-12-11-request-parameter-validation.md)
 - [2026-12-12 · 오늘의 Spring 자료 · 목록 입력의 null·빈 목록·원소 계약](spring/2026-12-12-dto-array-contract.md)
 - [2026-12-13 · 오늘의 Spring 자료 · 목록 순서와 응답 위치 계약](spring/2026-12-13-input-order-contract.md)
+- [2026-12-14 · 오늘의 Spring 자료 · 서비스가 전달받은 목록을 바꿀 때](spring/2026-12-14-service-input-mutation.md)
 
 ### SQL
 
@@ -180,6 +186,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-11 · 오늘의 편입수학 과제 · 구간의 교집합과 경계](math/2026-12-11-interval-intersection.md)
 - [2026-12-12 · 오늘의 편입수학 과제 · 부등식 경계와 반례](math/2026-12-12-boundary-counterexample.md)
 - [2026-12-13 · 오늘의 편입수학 과제 · 구간 안의 정수 세기](math/2026-12-13-integer-interval-count.md)
+- [2026-12-14 · 오늘의 편입수학 과제 · 음수로 나눌 때 부등호 방향](math/2026-12-14-linear-inequality-negative.md)
 
 ## 기록 원칙
 
