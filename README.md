@@ -49,6 +49,9 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-16 · 문자 반복 출력하기 · AI 참고 자료](algorithms/2026-12-16-programmers-120825/README.md)
 - [2026-12-16 · 특정 문자 제거하기 · AI 참고 자료](algorithms/2026-12-16-programmers-120826/README.md)
 - [2026-12-16 · 가위 바위 보 · AI 참고 자료](algorithms/2026-12-16-programmers-120839/README.md)
+- [2026-12-17 · 순서쌍의 개수 · AI 참고 자료](algorithms/2026-12-17-programmers-120836/README.md)
+- [2026-12-17 · 최댓값 만들기 (1) · AI 참고 자료](algorithms/2026-12-17-programmers-120847/README.md)
+- [2026-12-17 · 삼각형의 완성조건 (1) · AI 참고 자료](algorithms/2026-12-17-programmers-120889/README.md)
 
 ### Java
 
@@ -116,6 +119,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-14 · 오늘의 Java·Python 문법 자료 · 배열 대입과 복사](java/2026-12-14-array-copy-and-assignment.md)
 - [2026-12-15 · 오늘의 학습 자료 · 복합 대입](java/2026-12-15-compound-assignment.md)
 - [2026-12-16 · 오늘의 학습 자료 · 문자열 변경과 새 결과](java/2026-12-16-string-immutable.md)
+- [2026-12-17 · 오늘의 학습 자료 · 배열 칸 번호와 저장값](java/2026-12-17-basic-review.md)
 
 ### Python
 
@@ -132,6 +136,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-14 · 오늘의 CS 자료 · 같은 목록과 새 목록 구분](cs/2026-12-14-copy-alias.md)
 - [2026-12-15 · 오늘의 학습 자료 · 반복 종료 조건](cs/2026-12-15-loop-termination.md)
 - [2026-12-16 · 오늘의 학습 자료 · 문자 대응 관계](cs/2026-12-16-mapping.md)
+- [2026-12-17 · 오늘의 학습 자료 · 덮어쓰기와 누적](cs/2026-12-17-basic-review.md)
 
 ### Spring
 
@@ -144,6 +149,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-14 · 오늘의 Spring 자료 · 서비스가 전달받은 목록을 바꿀 때](spring/2026-12-14-service-input-mutation.md)
 - [2026-12-15 · 오늘의 학습 자료 · 재시도 횟수의 제한](spring/2026-12-15-bounded-retry.md)
 - [2026-12-16 · 오늘의 학습 자료 · 허용 값 목록 계약](spring/2026-12-16-enum-contract.md)
+- [2026-12-17 · 오늘의 학습 자료 · 요청 숫자 범위와 계산](spring/2026-12-17-basic-review.md)
 
 ### SQL
 
@@ -215,6 +221,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-14 · 오늘의 편입수학 과제 · 음수로 나눌 때 부등호 방향](math/2026-12-14-linear-inequality-negative.md)
 - [2026-12-15 · 오늘의 학습 자료 · 제곱과 이웃한 정수](math/2026-12-15-square-neighbors.md)
 - [2026-12-16 · 오늘의 학습 자료 · 함수의 대응표](math/2026-12-16-function-table.md)
+- [2026-12-17 · 오늘의 학습 자료 · 약수와 곱의 짝](math/2026-12-17-basic-review.md)
 
 ## 기록 원칙
 
