@@ -55,6 +55,9 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-21 · 개미 군단 · AI 참고 자료](algorithms/2026-12-21-programmers-120837/README.md)
 - [2026-12-21 · 주사위의 개수 · AI 참고 자료](algorithms/2026-12-21-programmers-120845/README.md)
 - [2026-12-21 · 합성수 찾기 · AI 참고 자료](algorithms/2026-12-21-programmers-120846/README.md)
+- [2026-12-22 · 모음 제거 · AI 참고 자료](algorithms/2026-12-22-programmers-120849/README.md)
+- [2026-12-22 · 문자열 정렬하기 (1) · AI 참고 자료](algorithms/2026-12-22-programmers-120850/README.md)
+- [2026-12-22 · 숨어있는 숫자의 덧셈 (1) · AI 참고 자료](algorithms/2026-12-22-programmers-120851/README.md)
 
 ### Java
 
@@ -124,6 +127,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-16 · 오늘의 학습 자료 · 문자열 변경과 새 결과](java/2026-12-16-string-immutable.md)
 - [2026-12-17 · 오늘의 학습 자료 · 배열 칸 번호와 저장값](java/2026-12-17-basic-review.md)
 - [2026-12-21 · 오늘의 학습 자료 · 배열 입력과 별도 숫자 입력](java/2026-12-21-basic-review.md)
+- [2026-12-22 · 오늘의 학습 자료 · 문자와 정수의 차이](java/2026-12-22-basic-review.md)
 
 ### Python
 
@@ -142,6 +146,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-16 · 오늘의 학습 자료 · 문자 대응 관계](cs/2026-12-16-mapping.md)
 - [2026-12-17 · 오늘의 학습 자료 · 덮어쓰기와 누적](cs/2026-12-17-basic-review.md)
 - [2026-12-21 · 오늘의 학습 자료 · 몫과 나머지 상태 추적](cs/2026-12-21-basic-review.md)
+- [2026-12-22 · 오늘의 학습 자료 · 필터와 변환 순서](cs/2026-12-22-basic-review.md)
 
 ### Spring
 
@@ -156,6 +161,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-16 · 오늘의 학습 자료 · 허용 값 목록 계약](spring/2026-12-16-enum-contract.md)
 - [2026-12-17 · 오늘의 학습 자료 · 요청 숫자 범위와 계산](spring/2026-12-17-basic-review.md)
 - [2026-12-21 · 오늘의 학습 자료 · 배열 길이 계약](spring/2026-12-21-basic-review.md)
+- [2026-12-22 · 오늘의 학습 자료 · 문자열 공백 정책](spring/2026-12-22-basic-review.md)
 
 ### SQL
 
@@ -229,6 +235,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-16 · 오늘의 학습 자료 · 함수의 대응표](math/2026-12-16-function-table.md)
 - [2026-12-17 · 오늘의 학습 자료 · 약수와 곱의 짝](math/2026-12-17-basic-review.md)
 - [2026-12-21 · 오늘의 학습 자료 · 직육면체와 단위](math/2026-12-21-basic-review.md)
+- [2026-12-22 · 오늘의 학습 자료 · 빈도표와 합계](math/2026-12-22-basic-review.md)
 
 ### 주간·월간 복습
 

@@ -1,0 +1,1 @@
+class Solution{public int[] solution(String my_string){int[] counts=new int[10]; int size=0; for(char c:my_string.toCharArray()){if(c>=48&&c<=57){counts[c-48]++;size++;}} int[] answer=new int[size];int index=0;for(int digit=0;digit<10;digit++){while(counts[digit]>0){answer[index++]=digit;counts[digit]--;}}return answer;}}
