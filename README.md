@@ -58,6 +58,9 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-22 · 모음 제거 · AI 참고 자료](algorithms/2026-12-22-programmers-120849/README.md)
 - [2026-12-22 · 문자열 정렬하기 (1) · AI 참고 자료](algorithms/2026-12-22-programmers-120850/README.md)
 - [2026-12-22 · 숨어있는 숫자의 덧셈 (1) · AI 참고 자료](algorithms/2026-12-22-programmers-120851/README.md)
+- [2026-12-23 · 소인수분해 · AI 참고 자료](algorithms/2026-12-23-programmers-120852/README.md)
+- [2026-12-23 · 컨트롤 제트 · AI 참고 자료](algorithms/2026-12-23-programmers-120853/README.md)
+- [2026-12-23 · 배열 원소의 길이 · AI 참고 자료](algorithms/2026-12-23-programmers-120854/README.md)
 
 ### Java
 
@@ -128,6 +131,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-17 · 오늘의 학습 자료 · 배열 칸 번호와 저장값](java/2026-12-17-basic-review.md)
 - [2026-12-21 · 오늘의 학습 자료 · 배열 입력과 별도 숫자 입력](java/2026-12-21-basic-review.md)
 - [2026-12-22 · 오늘의 학습 자료 · 문자와 정수의 차이](java/2026-12-22-basic-review.md)
+- [2026-12-23 · 오늘의 학습 자료 · 배열과 ArrayList 길이](java/2026-12-23-array-list.md)
 
 ### Python
 
@@ -147,6 +151,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-17 · 오늘의 학습 자료 · 덮어쓰기와 누적](cs/2026-12-17-basic-review.md)
 - [2026-12-21 · 오늘의 학습 자료 · 몫과 나머지 상태 추적](cs/2026-12-21-basic-review.md)
 - [2026-12-22 · 오늘의 학습 자료 · 필터와 변환 순서](cs/2026-12-22-basic-review.md)
+- [2026-12-23 · 오늘의 학습 자료 · 배열과 연결 리스트](cs/2026-12-23-array-linked-list.md)
 
 ### Spring
 
@@ -162,6 +167,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-17 · 오늘의 학습 자료 · 요청 숫자 범위와 계산](spring/2026-12-17-basic-review.md)
 - [2026-12-21 · 오늘의 학습 자료 · 배열 길이 계약](spring/2026-12-21-basic-review.md)
 - [2026-12-22 · 오늘의 학습 자료 · 문자열 공백 정책](spring/2026-12-22-basic-review.md)
+- [2026-12-23 · 오늘의 학습 자료 · 요청 목록과 DTO](spring/2026-12-23-request-list.md)
 
 ### SQL
 
@@ -236,6 +242,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-17 · 오늘의 학습 자료 · 약수와 곱의 짝](math/2026-12-17-basic-review.md)
 - [2026-12-21 · 오늘의 학습 자료 · 직육면체와 단위](math/2026-12-21-basic-review.md)
 - [2026-12-22 · 오늘의 학습 자료 · 빈도표와 합계](math/2026-12-22-basic-review.md)
+- [2026-12-23 · 오늘의 학습 자료 · 약수와 배수](math/2026-12-23-divisibility.md)
 
 ### 주간·월간 복습
 
