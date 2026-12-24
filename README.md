@@ -6,6 +6,20 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 
 자료가 작성된 날짜와 본인의 학습 완료 여부는 구분하며, 실제 수행 결과는 공부한 뒤 기록합니다.
 
+## 학습·복습 일정 · 한국 시간 오전 7시
+
+| 날짜 | 자료와 학습 범위 |
+|---|---|
+| 월~토 | algo의 새 문제 3개에 대한 Java·Python AI 참고 자료와 CS·Java·Spring·편입수학 학습 자료 |
+| 일요일 | 그 주 월~토 문제·TIL의 핵심 개념, 문법, 오답과 손풀이 복습 |
+| 매월 마지막 날 | 그달 전체 문제·TIL 총복습과 다음 달 복습 항목 정리 |
+
+- **월말 전체 복습을 최우선**으로 합니다. 그 외 일요일은 주간 복습, 그 외 월~토는 신규 학습일입니다.
+- 복습일에는 새 문제·새 진도를 추가하지 않습니다. 월말이 일요일이면 월간 복습에 해당 주도 함께 포함합니다.
+- 알고리즘 공동 스터디는 서희와 재민이 Java·Python으로 각각 직접 풀고 질문·오답을 공유합니다. TIL의 AI 참고 코드는 직접 풀이 후 확인하며 수행 완료로 집계하지 않습니다.
+- 복습 자료는 `reviews/`에 주간·월간으로 작성하고 README 색인에 연결합니다. 실제 재풀이·읽기·손풀이 완료 여부는 별도로 기록합니다.
+- SQL은 선택 과목이며, 수학은 완료 보고와 확인 가능한 진도에 맞춰 진행합니다.
+
 ## 학습 기록
 
 ### 알고리즘 · Java + Python
@@ -32,6 +46,24 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-15 · 자릿수 더하기 · AI 참고 자료](algorithms/2026-12-15-programmers-120906/README.md)
 - [2026-12-15 · 제곱수 판별하기 · AI 참고 자료](algorithms/2026-12-15-programmers-120909/README.md)
 - [2026-12-15 · 세균 증식 · AI 참고 자료](algorithms/2026-12-15-programmers-120910/README.md)
+- [2026-12-16 · 문자 반복 출력하기 · AI 참고 자료](algorithms/2026-12-16-programmers-120825/README.md)
+- [2026-12-16 · 특정 문자 제거하기 · AI 참고 자료](algorithms/2026-12-16-programmers-120826/README.md)
+- [2026-12-16 · 가위 바위 보 · AI 참고 자료](algorithms/2026-12-16-programmers-120839/README.md)
+- [2026-12-17 · 순서쌍의 개수 · AI 참고 자료](algorithms/2026-12-17-programmers-120836/README.md)
+- [2026-12-17 · 최댓값 만들기 (1) · AI 참고 자료](algorithms/2026-12-17-programmers-120847/README.md)
+- [2026-12-17 · 삼각형의 완성조건 (1) · AI 참고 자료](algorithms/2026-12-17-programmers-120889/README.md)
+- [2026-12-21 · 개미 군단 · AI 참고 자료](algorithms/2026-12-21-programmers-120837/README.md)
+- [2026-12-21 · 주사위의 개수 · AI 참고 자료](algorithms/2026-12-21-programmers-120845/README.md)
+- [2026-12-21 · 합성수 찾기 · AI 참고 자료](algorithms/2026-12-21-programmers-120846/README.md)
+- [2026-12-22 · 모음 제거 · AI 참고 자료](algorithms/2026-12-22-programmers-120849/README.md)
+- [2026-12-22 · 문자열 정렬하기 (1) · AI 참고 자료](algorithms/2026-12-22-programmers-120850/README.md)
+- [2026-12-22 · 숨어있는 숫자의 덧셈 (1) · AI 참고 자료](algorithms/2026-12-22-programmers-120851/README.md)
+- [2026-12-23 · 소인수분해 · AI 참고 자료](algorithms/2026-12-23-programmers-120852/README.md)
+- [2026-12-23 · 컨트롤 제트 · AI 참고 자료](algorithms/2026-12-23-programmers-120853/README.md)
+- [2026-12-23 · 배열 원소의 길이 · AI 참고 자료](algorithms/2026-12-23-programmers-120854/README.md)
+- [2026-12-24 · 369게임 · AI 참고 자료](algorithms/2026-12-24-programmers-120891/README.md)
+- [2026-12-24 · 배열의 유사도 · AI 참고 자료](algorithms/2026-12-24-programmers-120903/README.md)
+- [2026-12-24 · n의 배수 고르기 · AI 참고 자료](algorithms/2026-12-24-programmers-120905/README.md)
 
 ### Java
 
@@ -98,6 +130,12 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-13 · 오늘의 Java·Python 자료 · break와 return의 종료 범위](java/2026-12-13-break-return-scope.md)
 - [2026-12-14 · 오늘의 Java·Python 문법 자료 · 배열 대입과 복사](java/2026-12-14-array-copy-and-assignment.md)
 - [2026-12-15 · 오늘의 학습 자료 · 복합 대입](java/2026-12-15-compound-assignment.md)
+- [2026-12-16 · 오늘의 학습 자료 · 문자열 변경과 새 결과](java/2026-12-16-string-immutable.md)
+- [2026-12-17 · 오늘의 학습 자료 · 배열 칸 번호와 저장값](java/2026-12-17-basic-review.md)
+- [2026-12-21 · 오늘의 학습 자료 · 배열 입력과 별도 숫자 입력](java/2026-12-21-basic-review.md)
+- [2026-12-22 · 오늘의 학습 자료 · 문자와 정수의 차이](java/2026-12-22-basic-review.md)
+- [2026-12-23 · 오늘의 학습 자료 · 배열과 ArrayList 길이](java/2026-12-23-array-list.md)
+- [2026-12-24 · 문자열 비교](java/2026-12-24-practice.md)
 
 ### Python
 
@@ -113,6 +151,12 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-13 · 오늘의 CS 자료 · 값과 인덱스의 상태](cs/2026-12-13-value-index-state.md)
 - [2026-12-14 · 오늘의 CS 자료 · 같은 목록과 새 목록 구분](cs/2026-12-14-copy-alias.md)
 - [2026-12-15 · 오늘의 학습 자료 · 반복 종료 조건](cs/2026-12-15-loop-termination.md)
+- [2026-12-16 · 오늘의 학습 자료 · 문자 대응 관계](cs/2026-12-16-mapping.md)
+- [2026-12-17 · 오늘의 학습 자료 · 덮어쓰기와 누적](cs/2026-12-17-basic-review.md)
+- [2026-12-21 · 오늘의 학습 자료 · 몫과 나머지 상태 추적](cs/2026-12-21-basic-review.md)
+- [2026-12-22 · 오늘의 학습 자료 · 필터와 변환 순서](cs/2026-12-22-basic-review.md)
+- [2026-12-23 · 오늘의 학습 자료 · 배열과 연결 리스트](cs/2026-12-23-array-linked-list.md)
+- [2026-12-24 · 순서와 중복](cs/2026-12-24-practice.md)
 
 ### Spring
 
@@ -124,6 +168,12 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-13 · 오늘의 Spring 자료 · 목록 순서와 응답 위치 계약](spring/2026-12-13-input-order-contract.md)
 - [2026-12-14 · 오늘의 Spring 자료 · 서비스가 전달받은 목록을 바꿀 때](spring/2026-12-14-service-input-mutation.md)
 - [2026-12-15 · 오늘의 학습 자료 · 재시도 횟수의 제한](spring/2026-12-15-bounded-retry.md)
+- [2026-12-16 · 오늘의 학습 자료 · 허용 값 목록 계약](spring/2026-12-16-enum-contract.md)
+- [2026-12-17 · 오늘의 학습 자료 · 요청 숫자 범위와 계산](spring/2026-12-17-basic-review.md)
+- [2026-12-21 · 오늘의 학습 자료 · 배열 길이 계약](spring/2026-12-21-basic-review.md)
+- [2026-12-22 · 오늘의 학습 자료 · 문자열 공백 정책](spring/2026-12-22-basic-review.md)
+- [2026-12-23 · 오늘의 학습 자료 · 요청 목록과 DTO](spring/2026-12-23-request-list.md)
+- [2026-12-24 · 목록 응답 순서](spring/2026-12-24-practice.md)
 
 ### SQL
 
@@ -194,6 +244,16 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-13 · 오늘의 편입수학 과제 · 구간 안의 정수 세기](math/2026-12-13-integer-interval-count.md)
 - [2026-12-14 · 오늘의 편입수학 과제 · 음수로 나눌 때 부등호 방향](math/2026-12-14-linear-inequality-negative.md)
 - [2026-12-15 · 오늘의 학습 자료 · 제곱과 이웃한 정수](math/2026-12-15-square-neighbors.md)
+- [2026-12-16 · 오늘의 학습 자료 · 함수의 대응표](math/2026-12-16-function-table.md)
+- [2026-12-17 · 오늘의 학습 자료 · 약수와 곱의 짝](math/2026-12-17-basic-review.md)
+- [2026-12-21 · 오늘의 학습 자료 · 직육면체와 단위](math/2026-12-21-basic-review.md)
+- [2026-12-22 · 오늘의 학습 자료 · 빈도표와 합계](math/2026-12-22-basic-review.md)
+- [2026-12-23 · 오늘의 학습 자료 · 약수와 배수](math/2026-12-23-divisibility.md)
+- [2026-12-24 · 배수와 나머지](math/2026-12-24-practice.md)
+
+### 주간·월간 복습
+
+- [2026-12-20 · 주간 TIL 복습 자료 · 2026-12-20](reviews/weekly-2026-12-20.md)
 
 ## 기록 원칙
 
