@@ -64,6 +64,9 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-24 · 369게임 · AI 참고 자료](algorithms/2026-12-24-programmers-120891/README.md)
 - [2026-12-24 · 배열의 유사도 · AI 참고 자료](algorithms/2026-12-24-programmers-120903/README.md)
 - [2026-12-24 · n의 배수 고르기 · AI 참고 자료](algorithms/2026-12-24-programmers-120905/README.md)
+- [2026-12-26 · 암호 해독 · AI 참고 자료](algorithms/2026-12-26-programmers-120892/README.md)
+- [2026-12-26 · 대문자와 소문자 · AI 참고 자료](algorithms/2026-12-26-programmers-120893/README.md)
+- [2026-12-26 · 인덱스 바꾸기 · AI 참고 자료](algorithms/2026-12-26-programmers-120895/README.md)
 
 ### Java
 
@@ -136,6 +139,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-22 · 오늘의 학습 자료 · 문자와 정수의 차이](java/2026-12-22-basic-review.md)
 - [2026-12-23 · 오늘의 학습 자료 · 배열과 ArrayList 길이](java/2026-12-23-array-list.md)
 - [2026-12-24 · 문자열 비교](java/2026-12-24-practice.md)
+- [2026-12-26 · 문자와 문자열](java/2026-12-26-practice.md)
 
 ### Python
 
@@ -157,6 +161,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-22 · 오늘의 학습 자료 · 필터와 변환 순서](cs/2026-12-22-basic-review.md)
 - [2026-12-23 · 오늘의 학습 자료 · 배열과 연결 리스트](cs/2026-12-23-array-linked-list.md)
 - [2026-12-24 · 순서와 중복](cs/2026-12-24-practice.md)
+- [2026-12-26 · 문자 인코딩](cs/2026-12-26-practice.md)
 
 ### Spring
 
@@ -174,6 +179,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-22 · 오늘의 학습 자료 · 문자열 공백 정책](spring/2026-12-22-basic-review.md)
 - [2026-12-23 · 오늘의 학습 자료 · 요청 목록과 DTO](spring/2026-12-23-request-list.md)
 - [2026-12-24 · 목록 응답 순서](spring/2026-12-24-practice.md)
+- [2026-12-26 · 문자열 길이 계약](spring/2026-12-26-practice.md)
 
 ### SQL
 
@@ -250,6 +256,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-22 · 오늘의 학습 자료 · 빈도표와 합계](math/2026-12-22-basic-review.md)
 - [2026-12-23 · 오늘의 학습 자료 · 약수와 배수](math/2026-12-23-divisibility.md)
 - [2026-12-24 · 배수와 나머지](math/2026-12-24-practice.md)
+- [2026-12-26 · 등차수열의 항](math/2026-12-26-practice.md)
 
 ### 주간·월간 복습
 
