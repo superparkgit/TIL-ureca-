@@ -79,6 +79,9 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2027-01-01 · 옷가게 할인 받기 · AI 참고 자료](algorithms/2027-01-01-programmers-120818/README.md)
 - [2027-01-01 · 아이스 아메리카노 · AI 참고 자료](algorithms/2027-01-01-programmers-120819/README.md)
 - [2027-01-01 · 직각삼각형 출력하기 · AI 참고 자료](algorithms/2027-01-01-programmers-120823/README.md)
+- [2027-01-02 · 배열 자르기 · AI 참고 자료](algorithms/2027-01-02-programmers-120833/README.md)
+- [2027-01-02 · 진료 순서 정하기 · AI 참고 자료](algorithms/2027-01-02-programmers-120835/README.md)
+- [2027-01-02 · 모스부호 (1) · AI 참고 자료](algorithms/2027-01-02-programmers-120838/README.md)
 
 ### Java
 
@@ -156,6 +159,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-29 · 부분 문자열 범위](java/2026-12-29-practice.md)
 - [2026-12-30 · 정수 나눗셈과 나머지](java/2026-12-30-practice.md)
 - [2027-01-01 · 표준 입력 읽기](java/2027-01-01-practice.md)
+- [2027-01-02 · 배열 범위 복사](java/2027-01-02-practice.md)
 
 ### Python
 
@@ -182,6 +186,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-29 · 정렬과 원본](cs/2026-12-29-practice.md)
 - [2026-12-30 · 조건 분기와 집계](cs/2026-12-30-practice.md)
 - [2027-01-01 · 표준 입력과 반환](cs/2027-01-01-practice.md)
+- [2027-01-02 · 대응표 조회](cs/2027-01-02-practice.md)
 
 ### Spring
 
@@ -204,6 +209,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-29 · 페이지 경계 계약](spring/2026-12-29-practice.md)
 - [2026-12-30 · 집계 응답 DTO](spring/2026-12-30-practice.md)
 - [2027-01-01 · 콘솔 출력과 응답](spring/2027-01-01-practice.md)
+- [2027-01-02 · 요청 범위 검증](spring/2027-01-02-practice.md)
 
 ### SQL
 
@@ -285,6 +291,7 @@ Java·Python·CS·Spring·SQL과 공대 편입수학 학습 자료 및 직접 �
 - [2026-12-29 · 몫과 올림](math/2026-12-29-practice.md)
 - [2026-12-30 · 공배수와 최소공배수](math/2026-12-30-practice.md)
 - [2027-01-01 · 백분율 할인](math/2027-01-01-practice.md)
+- [2027-01-02 · 순위와 개수](math/2027-01-02-practice.md)
 
 ### 주간·월간 복습
 
