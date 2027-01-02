@@ -1,0 +1,1 @@
+class Solution { public int solution(int[] numbers){int first=0, second=0; for(int value:numbers){if(value>=first){second=first;first=value;}else if(value>second){second=value;}}return first*second;}}
